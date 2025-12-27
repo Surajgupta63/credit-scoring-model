@@ -1,0 +1,13 @@
+.env
+venv
+scoring/ml/Loan_default.csv
+scoring/ml/credit_scoring_model.ipynb
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+db.sqlite3
+media/
+.ipynb_checkpoints/
+*.sqlite3
